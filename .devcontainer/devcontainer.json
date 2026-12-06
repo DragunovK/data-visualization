@@ -1,0 +1,38 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+{
+	"name": "RUC-Data-Viz",
+	"image": "ghcr.io/astral-sh/uv:python3.13-bookworm-slim",
+	"forwardPorts": [
+		5006,
+		8000,
+		8786,
+		8787,
+		8888
+	],
+	"customizations": {
+		"vscode": {
+			"settings": {
+				"editor.formatOnSave": true,
+				"editor.tabSize": 4,
+				"notebook.formatOnSave.enabled": true,
+				"mypy-type-checker.path": [
+					"./.venv/bin/mypy"
+				],
+				"python.defaultInterpreterPath": "./.venv/bin/python",
+				"[python]": {
+					"editor.defaultFormatter": "charliermarsh.ruff",
+					"editor.codeActionsOnSave": {
+						"source.fixAll": "explicit"
+					}
+				}
+			},
+			"extensions": [
+				"ms-python.python",
+				"ms-python.mypy-type-checker",
+				"ms-toolsai.jupyter",
+				"charliermarsh.ruff"
+			]
+		}
+	},
+	"onCreateCommand": "./.devcontainer/on_create.sh"
+}

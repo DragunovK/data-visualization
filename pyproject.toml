@@ -1,0 +1,51 @@
+[project]
+name = "dataviz"
+version = "0.1.0"
+description = "Basic Data Visualization Project"
+readme = "README.md"
+requires-python = "==3.13.*"
+dependencies = [
+    "datashader>=0.17.0",
+    "holoviews>=1.20.2",
+    "hvplot>=0.11.2",
+    "jupyter>=1.1.1",
+    "jupyter-bokeh>=4.0.5",
+    "jupyterlab>=4.3.6",
+    "kaggle>=1.7.4.5",
+    "matplotlib>=3.10.1",
+    "networkx>=3.4.2",
+    "pandas>=2.2.3",
+    "plotly>=6.0.0",
+    "pyarrow>=25.0.1",
+    "pygithub>=2.7.0",
+    "scikit-learn>=1.6.1",
+    "scipy>=1.15.2",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+    "streamz>=0.6.4",
+    "yfinance>=1.8.0",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+
+geo = [
+    "geopandas>=1.1.1",
+    "geoviews>=1.14.1",
+]
+
+lint = [
+    "mypy>=1.15.0",
+    "ruff>=0.11.0",
+]
+
+[tool.setuptools]
+packages = ["tfidf", "crypto_spillovers"]
+py-modules = []
+
+[tool.setuptools.package-dir]
+tfidf = "src/tfidf"
+crypto_spillovers = "src/crypto_spillovers"
